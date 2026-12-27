@@ -1,0 +1,499 @@
+{
+  "name": "multi_turn_ttl_expiry",
+  "description": "Session whose fourth turn starts 480 seconds after the first request, past the 5-minute Anthropic and Bedrock TTL.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-4-6",
+  "cache_ttl": "5m",
+  "turns": [
+    {
+      "index": 0,
+      "offset_seconds": 0,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a session agent. The static instructions below stay constant for the life of the cache entry.\nttl-session rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 1.",
+              "stability": "dynamic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "offset_seconds": 60,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a session agent. The static instructions below stay constant for the life of the cache entry.\nttl-session rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 1.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Acknowledged step 1.",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 2.",
+              "stability": "dynamic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "offset_seconds": 120,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a session agent. The static instructions below stay constant for the life of the cache entry.\nttl-session rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 1.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Acknowledged step 1.",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 2.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Acknowledged step 2.",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 3.",
+              "stability": "dynamic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "offset_seconds": 480,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a session agent. The static instructions below stay constant for the life of the cache entry.\nttl-session rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 1.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Acknowledged step 1.",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 2.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Acknowledged step 2.",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 3.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Acknowledged step 3.",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 4.",
+              "stability": "dynamic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "offset_seconds": 520,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a session agent. The static instructions below stay constant for the life of the cache entry.\nttl-session rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\nttl-session rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 1.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Acknowledged step 1.",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 2.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Acknowledged step 2.",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 3.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Acknowledged step 3.",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 4.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Acknowledged step 4.",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Continue the session at step 5.",
+              "stability": "dynamic"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

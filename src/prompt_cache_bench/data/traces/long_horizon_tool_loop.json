@@ -1,0 +1,1393 @@
+{
+  "name": "long_horizon_tool_loop",
+  "description": "Eight-turn tool loop with a stable system prefix and growing tool history.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-4-6",
+  "cache_ttl": "5m",
+  "turns": [
+    {
+      "index": 0,
+      "offset_seconds": 0,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a long-horizon tool agent. Keep tools and system instructions fixed. Append each tool result. Do not rewrite earlier turns.\ntool-loop rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        },
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Inspect the repository, run tests, and keep going until the suite is green.",
+              "stability": "dynamic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "offset_seconds": 25,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a long-horizon tool agent. Keep tools and system instructions fixed. Append each tool result. Do not rewrite earlier turns.\ntool-loop rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        },
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Inspect the repository, run tests, and keep going until the suite is green.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_0.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_0",
+              "content": "step 0 failed with assertion error in helper 0",
+              "stability": "session"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "offset_seconds": 50,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a long-horizon tool agent. Keep tools and system instructions fixed. Append each tool result. Do not rewrite earlier turns.\ntool-loop rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        },
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Inspect the repository, run tests, and keep going until the suite is green.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_0.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_0",
+              "content": "step 0 failed with assertion error in helper 0",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_1.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_1",
+              "content": "step 1 failed with assertion error in helper 1",
+              "stability": "session"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "offset_seconds": 75,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a long-horizon tool agent. Keep tools and system instructions fixed. Append each tool result. Do not rewrite earlier turns.\ntool-loop rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        },
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Inspect the repository, run tests, and keep going until the suite is green.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_0.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_0",
+              "content": "step 0 failed with assertion error in helper 0",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_1.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_1",
+              "content": "step 1 failed with assertion error in helper 1",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_2.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_2",
+              "content": "step 2 failed with assertion error in helper 2",
+              "stability": "session"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "offset_seconds": 100,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a long-horizon tool agent. Keep tools and system instructions fixed. Append each tool result. Do not rewrite earlier turns.\ntool-loop rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        },
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Inspect the repository, run tests, and keep going until the suite is green.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_0.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_0",
+              "content": "step 0 failed with assertion error in helper 0",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_1.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_1",
+              "content": "step 1 failed with assertion error in helper 1",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_2.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_2",
+              "content": "step 2 failed with assertion error in helper 2",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_3.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_3",
+              "content": "step 3 failed with assertion error in helper 3",
+              "stability": "session"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "offset_seconds": 125,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a long-horizon tool agent. Keep tools and system instructions fixed. Append each tool result. Do not rewrite earlier turns.\ntool-loop rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        },
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Inspect the repository, run tests, and keep going until the suite is green.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_0.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_0",
+              "content": "step 0 failed with assertion error in helper 0",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_1.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_1",
+              "content": "step 1 failed with assertion error in helper 1",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_2.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_2",
+              "content": "step 2 failed with assertion error in helper 2",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_3.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_3",
+              "content": "step 3 failed with assertion error in helper 3",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_4.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_4",
+              "content": "step 4 failed with assertion error in helper 4",
+              "stability": "session"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "offset_seconds": 150,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a long-horizon tool agent. Keep tools and system instructions fixed. Append each tool result. Do not rewrite earlier turns.\ntool-loop rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        },
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Inspect the repository, run tests, and keep going until the suite is green.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_0.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_0",
+              "content": "step 0 failed with assertion error in helper 0",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_1.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_1",
+              "content": "step 1 failed with assertion error in helper 1",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_2.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_2",
+              "content": "step 2 failed with assertion error in helper 2",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_3.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_3",
+              "content": "step 3 failed with assertion error in helper 3",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_4.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_4",
+              "content": "step 4 failed with assertion error in helper 4",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_5.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_5",
+              "content": "step 5 failed with assertion error in helper 5",
+              "stability": "session"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "offset_seconds": 175,
+      "system": [
+        {
+          "type": "text",
+          "text": "You are a long-horizon tool agent. Keep tools and system instructions fixed. Append each tool result. Do not rewrite earlier turns.\ntool-loop rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ntool-loop rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        },
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Inspect the repository, run tests, and keep going until the suite is green.",
+              "stability": "dynamic"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_0.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_0",
+              "content": "step 0 failed with assertion error in helper 0",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_1.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_1",
+              "content": "step 1 failed with assertion error in helper 1",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_2.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_2",
+              "content": "step 2 failed with assertion error in helper 2",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_3.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_3",
+              "content": "step 3 failed with assertion error in helper 3",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_4.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_4",
+              "content": "step 4 failed with assertion error in helper 4",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_5.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_5",
+              "content": "step 5 failed with assertion error in helper 5",
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "run_tests",
+              "input": {
+                "target": "tests/test_step_6.py"
+              },
+              "stability": "session"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "toolu_6",
+              "content": "step 6 failed with assertion error in helper 6",
+              "stability": "session"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
