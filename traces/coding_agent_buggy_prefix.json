@@ -1,0 +1,365 @@
+{
+  "name": "coding_agent_buggy_prefix",
+  "description": "Coding agent that injects a timestamp and request id into the system prompt and reorders tools on every turn.",
+  "provider": "anthropic",
+  "model": "claude-sonnet-4-6",
+  "cache_ttl": "5m",
+  "turns": [
+    {
+      "index": 0,
+      "offset_seconds": 0,
+      "system": [
+        {
+          "type": "text",
+          "text": "Current time: 2026-03-01T09:00:00Z\nrequest_id: req-0-aa11\nYou are a coding agent. Follow the repository conventions, write tests for behaviour changes, and keep the shared prompt prefix stable.\ncoding-agent rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        },
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Find the failing unit test and identify the function under test.",
+              "stability": "dynamic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "offset_seconds": 70,
+      "system": [
+        {
+          "type": "text",
+          "text": "Current time: 2026-03-01T09:01:10Z\nrequest_id: req-1-aa11\nYou are a coding agent. Follow the repository conventions, write tests for behaviour changes, and keep the shared prompt prefix stable.\ncoding-agent rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        },
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        },
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Read the function and propose a minimal patch.",
+              "stability": "dynamic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "offset_seconds": 140,
+      "system": [
+        {
+          "type": "text",
+          "text": "Current time: 2026-03-01T09:02:40Z\nrequest_id: req-2-aa11\nYou are a coding agent. Follow the repository conventions, write tests for behaviour changes, and keep the shared prompt prefix stable.\ncoding-agent rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        },
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Apply the patch and run the tests.",
+              "stability": "dynamic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "offset_seconds": 210,
+      "system": [
+        {
+          "type": "text",
+          "text": "Current time: 2026-03-01T09:04:05Z\nrequest_id: req-3-aa11\nYou are a coding agent. Follow the repository conventions, write tests for behaviour changes, and keep the shared prompt prefix stable.\ncoding-agent rule 0000: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0001: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0002: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0003: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0004: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0005: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0006: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0007: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0008: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0009: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0010: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0011: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0012: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0013: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0014: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0015: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0016: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0017: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0018: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0019: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0020: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0021: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0022: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0023: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0024: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0025: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0026: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0027: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0028: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0029: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0030: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0031: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0032: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0033: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0034: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0035: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0036: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0037: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0038: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0039: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0040: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0041: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0042: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0043: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0044: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0045: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0046: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0047: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0048: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0049: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0050: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0051: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0052: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0053: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0054: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0055: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0056: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0057: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0058: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0059: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0060: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0061: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0062: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0063: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0064: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0065: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0066: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0067: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0068: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0069: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0070: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0071: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0072: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0073: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0074: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0075: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0076: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0077: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0078: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0079: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0080: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0081: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0082: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0083: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0084: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0085: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0086: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0087: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0088: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.\ncoding-agent rule 0089: keep the shared prefix byte-stable, place dynamic fields after reusable instructions, and record tool results without rewriting earlier blocks.",
+          "stability": "static",
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        }
+      ],
+      "tools": [
+        {
+          "name": "apply_patch",
+          "description": "Apply a unified diff to a workspace file.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "diff": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "diff"
+            ]
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search the static documentation corpus.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query"
+            ]
+          }
+        },
+        {
+          "name": "read_file",
+          "description": "Read a UTF-8 file from the workspace.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ]
+          }
+        },
+        {
+          "name": "run_tests",
+          "description": "Run the project test command and return stdout.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Summarise the remaining failure if any.",
+              "stability": "dynamic"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
